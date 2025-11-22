@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PhotoViews"
+rootProject.name = "AndroidBaseSetup"
 include(":app")
